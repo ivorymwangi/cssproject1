@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ivory's Fine Dining</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a href="#" class="navbar-brand">Ivory's Fine Dining</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>Where Every Dish <br>Tells a <em>Story</em></h1>
+            <p class="hero-sub">A sanctuary of fine flavours, crafted with seasonal ingredients and served with quiet elegance.</p>
+            <a href="#menu" class="btn btn-gold">Explore the Menu</a>
+        </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="section-label">Our Offerings</span>
+                <h2 class="section-title">Signature Dishes</h2>
+                <div class="rule"></div>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="menu-card h-100">
+                        <img src="images/duck.jpg" alt="">
+                        <div class="menu-card-body">
+                            <h3>Duck Confit</h3>
+                            <p>Slow-cooked Barbary duck leg, cherry jus, wilted greens, pomme purée.</p>
+                            <span class="price-tag">ksh 3,200</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="menu-card h-100">
+                        <img src="images/salmon.jpg" alt="">
+                        <div class="menu-card-body">
+                            <h3>Pan-Seared Salmon</h3>
+                            <p>Atlantic salmon, citrus beurre blanc, capers, asparagus, dill oil.</p>
+                            <span class="price-tag">ksh 2,800</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="menu-card h-100">
+                        <img src="images/mushroom.jpg" alt="">
+                        <div class="menu-card-body">
+                         <h3>Mushroom Risotto</h3>
+                         <p>Carnaroli rice, porcini cream, black truffle shavings, aged Parmigiano.</p>
+                         <span class="price-tag">ksh 2,000</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="section-label">Reservation; Enquiries</span>
+                <h2 class="section-title">Get in Touch</h2>
+                <div class="rule"></div>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-7">
+                    <form>
+                        <div class="mb-4">
+                            <label class="form-label" for="contactName">Full Name</label>
+                            <input type="text" id="contactName" class="form-control" placeholder="Your name">
+                        </div>
+                        <div class="mb-4">
+                            <label for="contactEmail" class="form-label">Email Address</label>
+                            <input type="email" id="contactName" class="form-control" placeholder="Your name">
+                        </div>
+                        <div class="mb-4">
+                            <label for="contactMsg" class="form-label">Message</label>
+                            <textarea class="form-control" id="contactMsg" rows="5" placeholder="Reservation request, dietary requirements, private dining…"></textarea>
+                        </div>
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-gold px-5">Send Message</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <div class="footer-brand">Ivory's Fine Dining</div>
+                    <div class="footer-copy">&copy; 2026 Maison Étoile. All rights reserved.</div>
+                </div>
+                <div class="col-md-6 text-md-end mt-3 mt-md-0">
+                   <a href="#" class="social-icon"><i class="bi bi-Instagram"></i></a>
+                   <a href="#" class="social-icon"><i class="bi bi-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

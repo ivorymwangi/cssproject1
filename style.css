@@ -1,0 +1,212 @@
+*{
+scroll-behavior: smooth;
+}
+body{
+    background-color: #fdfbf8;
+    color: #3d3830;
+    font-family: 'Playfair Display',sans-serif;
+    font-weight: 300;
+    line-height: 1.7;
+}
+h1, h2, h3 {
+    font-family: 'Raleway' , sans-serif;
+}
+.navbar{
+    background-color:rgba(253, 251, 248, 0.97) ;
+    border-bottom: 1px solid #e8e4de;
+    padding: 1.1rem 0;
+}
+.navbar-brand{
+    font-family: 'Raleway', sans-serif;
+    font-weight: 600;
+    font-size: 1.55rem;
+    color: #3d3830 !important;
+    letter-spacing: 0.04rem;
+}
+.navbar-nav .nav-link{
+    color: #7a7269 !important;
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.12rem;
+    text-transform: uppercase;
+    margin-left: 1.4rem;
+    transition: color 0.2s;
+}
+.navbar-toggler{
+    border-color: #cdbeb5;
+}
+.navbar-toggler-icon {
+  background-image: url("images/hero.jpg");
+}
+.hero {
+  min-height: 100vh;
+  background:
+    
+    url("images/hero.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero h1{
+    font-size: 1rem;
+    font-weight: 300;
+    line-height: 1.05;
+    color: #3d3830;
+    margin-bottom: 1.5rem;
+}
+.hero h1 em{
+    font-style:italic ;
+    color: #8a7d6e;
+}
+.hero-sub{
+    font-size: 0.95rem;
+    color: #7a7269;
+    opacity: 0.9;
+    margin-bottom: 2.5rem;
+    max-width: 420px;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+.btn-gold{
+    background-color: transparent;
+    border: 1px solid #8a7d6e;
+    color: #8a7d6e;
+    font-family: 'Playfair Display',sans-serif;
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.18rem;
+    text-transform: uppercase;
+    padding: 0.75rem 2.2rem;
+    transition: background-color 0.25s, color 0.25s;
+}
+.btn-gold:hover{
+    background-color: #8a7d6e;
+    color: #fdfbf8;
+}
+section{
+    padding: 90px 0;
+}
+.section-label{
+    font-size: 0.68rem;
+    letter-spacing: 0.22rem;
+    text-transform: uppercase;
+    color: #9e9284;
+    display: block;
+    margin-bottom: 0.6rem;
+}
+.section-title{
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 300;
+    color: #3d3830;
+    margin-bottom: 0.5rem;
+}
+.rule{
+    width: 48px;
+    height: 1px;
+    background: #cdbeb5;
+    margin: 1.4rem auto;
+}
+.menu-section{
+    background-color: #ede8de;
+}
+.menu-card{
+    background-color: #fdfbf8;
+    border: 1px solid #e8e4de;
+    border-radius: 2px;
+    overflow: hidden;
+    transition: transform 0.3s, border-color 0.3s;
+
+}
+.menu-card:hover{
+    transform: translateY(-4px);
+    border-color: #cdbeb5;
+
+}
+.menu-card img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+.menu-card-body{
+    padding: 1.4rem 1.6rem 1.8rem;
+}
+.menu-card-body h3{
+    font-size: 1.4rem;
+    font-weight: 400;
+    color: #3d3830;
+    margin-bottom: 0.4rem;
+}
+.menu-card-body p{
+    font-size: 0.85rem;
+    color: #7a7269;
+    margin-bottom: 1rem;
+
+}
+.price-tag{
+    font-family: 'Raleway' , sans-serif;
+    font-size: 1.35rem;
+    color: #8a7d6e;
+    font-style: italic;
+}
+.contact-section{
+    background-color: #ede8de;
+}
+.form-control,
+.form-select{
+    background-color: #fdfbf8;
+    border: 1px solid #e8e4de;
+    border-radius: 2px;
+    color: #3d3830;
+    font-family: 'Playfair Display', sans-serif;
+    font-size: 0.88rem;
+    padding: 0.8rem 1rem;
+
+}
+.form-control::placeholder{
+    color: #c4beb5;
+}
+.form-control:focus{
+    background-color: #fdfbf8;
+    border-color: #8a7d6e;
+    box-shadow:0 0 0 0.2rem rgba(138, 125, 110, 0.12); 
+    color: #3d3830;
+}
+.form-label{
+    font-size: 0.72rem;
+    letter-spacing: 0.12rem;
+    text-transform: uppercase;
+    color: #7a7269;
+    margin-bottom: 0.4rem;
+}
+footer{
+    background-color: #3d3830;
+    border-top: 1px solid rgba(196, 190, 181, 0.2);
+    padding: 2.5rem 0;
+}
+.footer-brand{
+    font-family: 'Raleway', sans-serif;
+    font-size: 1.3rem;
+    color: #f8f4ee;
+    margin-top: 0.3rem;
+}
+.social-icon{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border: 1px solid rgba(196, 190, 181, 0.3);
+    border-radius: 50%;
+    color: #cdbeb5;
+    font-size: 0.9rem;
+    text-decoration: none;
+    margin-left: 0.5rem;
+    transition: color 0.2s, border-color 0.2s;
+}
+.social-icon:hover{
+    color: #f8f4ee;
+    border-color: #f8f4ee;
+}
